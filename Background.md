@@ -15,7 +15,7 @@ Also, if the normalized repair rate is 100%, the BIRA can be said to have an opt
 ## **[Hardware Overhead]**
 
 Hardware overhead refers to the additional hardware required to implement BIRA in memory.
-Minimizing this overhead is essential for creating a more cost-effective BIRA, so algorithms need to be developed to achieve this goal
+Minimizing this overhead is essential for creating a more cost-effective BIRA, so algorithms need to be developed to achieve this goal.
 
 
 
@@ -57,4 +57,20 @@ The generally expressed expression is as following equation (3).
 
 ![image](https://github.com/KakaoSoup/Built-In-Redundancy-Analysis/assets/96875348/0f18f99c-152d-4564-b3cf-cb43b8be93cb)
 
+
+***
+
+# **[Spares]**
+
+In the case of Cost-Efficient spare structures [2], spares can be classified from various perspectives.
+Spares can be divided according to length, coverage area, and direction.
+First, in the case of length, it is divided into single and double. A single is a spare that can cover one memory bank per spare, and a double can cover two memory banks per spare.
+Second, the scope of coverage can be divided into local, common, and global. A local spare is a spare that can cover only one block per spare, and the blocks that can be covered are predetermined.
+A common spare is a spare that can cover two adjacent memory blocks.
+Therefore, local and common spares have the advantage of fast access speed because their physical location is close to the memory block.
+And if you use a lot of common spares, the BIRA can repair problems more efficiently, so the repair rate increases.
+In the case of a global spare, it is a spare that can cover all lines of memory.
+However, the access speed is slow due to the physical distance from the memory block, but the repair rate increases because all locations can be accessed.
+
+![image](https://github.com/KakaoSoup/Built-In-Redundancy-Analysis/assets/96875348/180e0ee0-f7dd-485d-801c-ef07271fe84f)
 
