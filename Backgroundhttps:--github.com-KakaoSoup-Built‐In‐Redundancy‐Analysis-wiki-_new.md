@@ -1,6 +1,7 @@
 # [Repair Rate]
 
-![image](https://github.com/KakaoSoup/Built-In-Redundancy-Analysis/assets/96875348/491a4b42-4d6e-4b4b-b42b-38256fb776f4) - (1)
+
+ - (1)
 
 ![image](https://github.com/KakaoSoup/Built-In-Redundancy-Analysis/assets/96875348/d86721fd-a415-4f99-ab19-92cdcae5cc14) - (2)
 
