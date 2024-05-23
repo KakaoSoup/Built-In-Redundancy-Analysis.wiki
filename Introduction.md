@@ -10,7 +10,7 @@ The memory repair methods include BIST (Built-In Self-Test) and BIRA (Built-In R
 
 ![image](https://github.com/KakaoSoup/Built-In-Redundancy-Analysis/assets/96875348/bbf67f90-47ad-4b2f-bea3-6bf4f40836b0)
 
-Figure. Memory Repair Process with BIST and BIRA.
+_Figure. Memory Repair Process with BIST and BIRA._
 
 To improve the performance of BIRA, H/W overhead and RA (Redundancy Analysis) time must be reduced, and the repair rate of BIRA must be increased. These factors are important because they determine the cost and performance of a semiconductor. However, there is a trade-off because these factors cannot be improved at the same. Even if all factors are important, the most important factor in current semiconductors is yield. Therefore, the repair rate, which is related to yield, is the most important feature in memory.
 
@@ -18,6 +18,6 @@ To improve the performance of BIRA, H/W overhead and RA (Redundancy Analysis) ti
 
 ![image](https://github.com/KakaoSoup/Built-In-Redundancy-Analysis/assets/96875348/e3d4a878-26bf-4142-b743-e317776170c1)
 
-Figure. Given Spare Structure of Project
+_Figure. Given Spare Structure of Project_
 
 So, the objective of this project is to design an effective BIRA with a 100% normalized repair rate in the memory with multiple banks. The repair rate is different when using various spare structures [1]. Therefore, proposed BIRA was designed to operate on these three spare structures (Fig.) and checked how the repair rate and analysis time are changed with these structures.
